@@ -99,8 +99,7 @@ for cross-device, cross-media campaigns, the panel would be a probability-sample
 “single source” panel that measures digital, linear TV, and OTT across desktop, mobile, 
 and TV devices through passive metering technology. 
  
-### Q: What are the pros and cons you considered for the census/panel approach 
-outlined? 
+### Q: What are the pros and cons you considered for the census/panel approach outlined? 
 A: The pros are: (1) it works for data providers who have different types of user identifiers 
 (cookie, device ID, email address, etc), (2) you can measure smaller campaigns and 
 campaigns with finer decompositions than measuring within a panel alone, (3) quality 
@@ -135,7 +134,7 @@ VID models per market, so it is not strictly required that a single entity be so
 responsible for this. The decision of whether to allow more than one model would also be a 
 local decision. 
  
-### Q: Explain more about VID and methodology.  
+### Q: Can you explain more about VID and methodology?  
 A: ​Complete details of the VID model can be found in the paper ​Virtual People: 
 Actionable Reach Modeling​. 
  
@@ -188,7 +187,7 @@ multiple, which also allows it to address co-viewing.
 ## Documents on VID modeling
 Virtual People: Actionable Reach Modeling​ provides an in-depth description of the 
 VID model as applied to cross-device reach modeling. 
-Privacy 
+
 ### Q: Can you provide an overview of the “privacy-focused algorithm on 
 measurement”, such as, what are the privacy requirements for the algorithm, what 
 are the measurement methodologies used to fulfill the privacy requirements? 

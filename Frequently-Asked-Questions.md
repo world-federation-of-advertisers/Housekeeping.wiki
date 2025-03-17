@@ -75,7 +75,7 @@ and degraded sharply under 5,000 people. However, the sample size required to pr
 sufficient quality would need to be determined separately for the multi-publisher system 
 we’re proposing. 
  
-### Q: How does panel → census calibration work? 
+### Q: How does panel census calibration work? 
 A: ​The panel is used to train a Virtual ID model that maps a publisher's impressions from 
 the publisher’s identifier(s), e.g., cookies, user name, etc., to the VID identifier in a 
 probabilistic way. This allows publishers to map to VIDs in a consistent way, regardless of 
@@ -163,8 +163,8 @@ even logged in, the demographics of the panel will be used as an approximation.
 ### Q: How are VIDs brought together and calibrated? 
 A: ​Calibration of the VID model to the panel happens during the construction of the VID 
 model itself so that the VIDs produced by the model during the execution phase follow 
-this calibration procedure. For additional information, see the question, _H​ow does panel → _
-_census calibration work​, in the Panels section above. _ 
+this calibration procedure. For additional information, see the question, _H​ow does panel 
+census calibration work​, in the Panels section above._ 
  
 ### Q: Can we get examples of a few VID models? It would be good to see # of features, how they are represented, etc. 
 A: ​We will provide an example in the future. 

@@ -194,7 +194,7 @@ measurement”, such as, what are the privacy requirements for the algorithm, wh
 are the measurement methodologies used to fulfill the privacy requirements? 
 A: ​There are a few requirements for the privacy-focused algorithm on measurement:  
 
-**User re-identification prevention:​ **Data providers for this system should be able 
+**User re-identification prevention:​** Data providers for this system should be able 
 to ensure that their users’ data is not re-identifiable (i.e., an observer seeing any 
 data in or output of this system cannot tell if a particular user’s information was 
 used in the computation). An exception is where data belongs to consenting 

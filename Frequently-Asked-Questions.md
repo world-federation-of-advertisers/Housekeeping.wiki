@@ -1,11 +1,11 @@
 # WFA Cross-Media Measurement System FAQ
 
-### Q: How is this proposed system governed? 
+### Q: How is the Halo CMM governed? 
 A: Governance is a local market decision. Some of the infrastructure will be open-sourced 
 at least as a reference implementation and can be adopted directly if the local market’s 
 governing body chooses to do so. 
  
-### Q: How do offline data or other data sources connect to this blueprint? Where 
+### Q: How do offline data or other data work with the Halo CMM? For example, where 
 does linear and OTT fit into this? 
 A: ​Other traditional forms of panel-based measurement can be connected to the system 
 via the Virtual ID model. This is done by extrapolating the panelist data to a set of virtual 
@@ -16,37 +16,37 @@ their logs.
  
 ### Q: How is R/F deduplicated across platforms? 
 A: ​There are two major components that enable reach and frequency deduplication.  
-The first component, the Virtual People ID, which is built from combined panel assets as the 
+
+**The first component**, the Virtual People ID, which is built from combined panel assets as the 
 source of truth, establishes a common probabilistic identity framework that provides the 
 foundation for deduplication across different platforms by labeling each impression with a Virtual 
-ID. The second component refers to the specific methods that deduplicate Reach and 
+ID. 
+
+**The second component** refers to the specific methods that deduplicate Reach and 
 Frequency from the VID-labeled impression data. After each platform labels its impression data 
-according to the VID model, they will transform this data into private sketches that will be shared 
+according to the VID model, the system transforms the data into private sketches that will be shared 
 with the measurement service. These private sketches capture the reach and frequency 
 information on each platform and can be combined across platforms by local measurement 
 services to produce deduplicated reach and frequency via private cardinality estimators.  
  
-### Q: Who owns the copyright for this, given it’s open-sourced?  
-A: ​No production code has been written as yet, and this question will be addressed before that 
-happens. The ​Evaluation Framework​ has been released under the ​Apache 2.0​ license and as 
-such, grants anyone “a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable 
-copyright license.” 
+### Q: Who owns the intellectual property for Halo CMM, given it’s open-sourced?  
+A: Halo CMM has been released under the ​Apache 2.0​ license, and as such, grants anyone “a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license.” 
  
-### Q: It seems that this system is built for large publishers. How can you ensure that this 
-system works for both small publishers and broadcasters as well as larger?   
+### Q: It seems that Halo CMM is built for large publishers. How can you ensure that Halo CMM works for both small publishers and broadcasters, as well as larger media owners?   
 A: ​We have spent a considerable amount of time thinking about how to best accommodate 
-smaller publishers, and, indeed, those without logged-in users. We see several ways to make 
-integration easier: 
+smaller publishers, including those without logged-in users. We've identified several ways to make 
+integration easier with this regard, including:
+ 
 * Creation of a rich set of client libraries in multiple languages that makes it easy to provide input to the measurement system. 
 * Creation of a cloud deployment that could be run by the publisher where the only requirement would be that the publisher send logs to this deployment for processing.
-* A common deployment of this service that could be run by an independent entity that smaller publishers could integrate with. 
+* A common deployment of this service that could be run by an independent entity that smaller publishers could integrate with.
+* Creation of EDP Aggregator, which importantly reduces costs and other barriers for smaller publishers to participate. 
 
 These provide a range of options that allow a publisher to balance privacy and ease of integration. Of the options we considered, we believe that the Virtual ID model best accommodates publishers without logged-in users, and allows them to have all of their impressions counted while defaulting to the panel demographics for segmentation. 
 
 ### Q: How do you ensure the authenticity of the input data to the system?  
 A: ​This will be handled by audits and certifications as is common practice, given that this would 
 be a potential issue for any cross-publisher measurement system. 
-Panel 
 
 ### Q: Who owns, operates, and runs the panel? 
 A: ​This should be a local market decision. 
